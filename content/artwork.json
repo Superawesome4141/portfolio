@@ -2,58 +2,30 @@
   "items": [
     {
       "title": "Frog character",
-      "category": "3D",
       "subtitle": "Character / 3D",
-      "year": "202X",
-      "description": "A character modelling project. Add your workflow, sculpting details and final renders.",
+      "category": "3D",
+      "featured": true,
+      "year": "2025",
+      "engine": "Blender, Substance Painter 3D, Unreal Engine 5",
+      "description": "This is my rendition based on the concept art made by Carlos Arranz's \"Animal Characters\". This character was an absolute blast to make as it was one of the first times I've ever used sculpting. I've fully rigged this character and made several animations for it and exported these into Unreal engine. The whole process took me about 48 hours and the character was fully sculpted inside Blender with the textures being made inside Substance painter 3D.",
       "process": "Describe your modelling and texturing process.",
-      "cover": "",
-      "gallery": [],
-      "featured": true
+      "cover": "/images/83bf055e-cba5-458e-87b1-7ee8c0c657d0_rw_1200.png"
     },
     {
       "title": "Light cycle batons",
-      "category": "3D",
       "subtitle": "Prop / 3D",
-      "year": "202X",
-      "description": "A hard-surface prop project. Add modelling, materials and presentation details.",
-      "process": "Describe the workflow and tools used.",
-      "cover": "",
-      "gallery": [],
-      "featured": false
-    },
-    {
-      "title": "Vehicle concepts",
-      "category": "Concept",
-      "subtitle": "Vehicle / Concept",
-      "year": "202X",
-      "description": "A collection of vehicle designs and hard-surface explorations.",
-      "process": "Describe your design process.",
-      "cover": "",
-      "gallery": [],
-      "featured": false
-    },
-    {
-      "title": "Robot designs",
       "category": "3D",
-      "subtitle": "Character / 3D",
-      "year": "202X",
-      "description": "Character and mechanical design experiments.",
-      "process": "Describe your workflow.",
-      "cover": "",
-      "gallery": [],
-      "featured": false
-    },
-    {
-      "title": "Visual experiments",
-      "category": "Other",
-      "subtitle": "Experiments",
-      "year": "202X",
-      "description": "A collection of other visual explorations.",
-      "process": "Add relevant notes.",
-      "cover": "",
-      "gallery": [],
-      "featured": false
+      "featured": false,
+      "year": "2025",
+      "engine": "Blender, Substance Painter 3D",
+      "description": "I've always been a big fan of sci-fi and the Tron movies are one of my absolute favorite to watch so I just had to make something from that universe eventualy. So why not start with one of the most universal items from that universe, the Batons. This little project took me about a day to complete and was mainly a test to see if I was able to go through the full pipeline smoothly after a long break from 3D. This work was created using Blender and Substance painter 3D.",
+      "process": "Describe the workflow and tools used.",
+      "cover": "/images/499ff49d-0c0e-4ce2-8ae2-88f6f283b608_rw_1920.png",
+      "gallery": [
+        "/images/83eb3846-f2fb-4ac9-b0af-2dab1ce55684_rw_1920.png",
+        "/images/91bbf064-503b-443f-a36b-06fff316944c_rw_1920.png",
+        "/images/b90d41bc-cf9d-4df5-b135-dd4e71133bbd_rw_1920.jpg"
+      ]
     }
   ]
 }
