@@ -2,42 +2,22 @@
   "items": [
     {
       "title": "Dead Badge",
-      "category": "Game",
       "subtitle": "First-person shooter · Unreal Engine 5",
-      "year": "202X",
+      "category": "Game",
+      "featured": true,
+      "year": "2025",
       "engine": "Unreal Engine 5",
       "role": "Game design / Development",
-      "description": "An alternative-history crime thriller set in 1960s New York. Replace this with your own description.",
-      "process": "Describe your design decisions, development process, technical challenges and what you learned.",
-      "cover": "",
-      "gallery": [],
-      "featured": true
-    },
-    {
-      "title": "Project title two",
-      "category": "Prototype",
-      "subtitle": "Experimental mechanics",
-      "year": "202X",
-      "engine": "Unity",
-      "role": "Gameplay development",
-      "description": "Add a short introduction to this project.",
-      "process": "Describe your approach and contribution.",
-      "cover": "",
-      "gallery": [],
-      "featured": true
-    },
-    {
-      "title": "Project title three",
-      "category": "Game",
-      "subtitle": "Game development",
-      "year": "202X",
-      "engine": "",
-      "role": "",
-      "description": "Add a short introduction.",
-      "process": "Describe the development process.",
-      "cover": "",
-      "gallery": [],
-      "featured": false
+      "description": "\"Dead Badge\" is an FPS set in an alternative history of 1960s New York City, which is overrun by mafia activity. You play as Billy Law, the last good detective in this crime-ridden city, trying to solve the tragic murder of your colleague, who was shot right in front of your eyes. You venture into a deep undercover operation and are met with hard choices, do you keep your cover or try to safeguard as many lives as you can? The choice is yours.\n\nI made this prototype as part of my studies at Syntra - Antwerpen Berchem, under a one year program \"Indie game developer\".\nThis prototype features two tutorial levels which guide the player through the basic gameplay mechanics of Dead Badge.\n\nThis project was made in Unreal engine 5 and was my first \"big\" project using this game engine. \n\n",
+      "process": "Reference reference reference! Nothing more important, as part of designing this world and everything around it it was very important to take in what one might've found if they were pulled back in time to visit such a bustling metropolis.\nWith some searching I found an inspiring location that I tried recreating in one of these levels, Pier 54 located on the Hudson River, a good place for a shootout don't you think?\nWell so did I.\nDesigning this level as a maze of crates and cargo the player is forced to treat every corner as if there was an army waiting for him on the other side. Carefully peaking out and trying not to lose their heads.\n\nDuring this project I learned about sculpting and animating weapons for a first person character.\nI soon found out that it was tremendously challenging to create a good feeling animation for the weapons in my game but I had an amazing time learning from this, as modeling and animating firearms and hard surface objects in general is a topic I love getting into and is definitely a topic I will endulge in more throughout my career.",
+      "cover": "/images/DeadBadgePic2.png",
+      "gallery": [
+        "/images/DeadBadgePic.png",
+        "/images/DeadBadgePic3.png",
+        "/images/DeadBadgePic4.png",
+        "/images/fee28b77-dab1-4f86-9553-3c2ce957351c_rw_1200.png",
+        "/images/9dbfec10-7ad3-424b-b90b-d8a3c38efaf4_rw_1200.png"
+      ]
     }
   ]
 }
