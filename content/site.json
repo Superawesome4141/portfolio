@@ -4,7 +4,7 @@
     "line1": "MAKINGTEST",
     "accent": "THINGS",
     "line3": "THAT MOVE.",
-    "intro": "I'm a game developer with an interest in gameplay, worldbuilding, visual design and the little details that bring a world to life.",
+    "intro": "I'm an aspiring game developer from the little country of Belgium who cannot wait to start on the next project. Large or small, I'll do it all! Find out more about me in my \"About\" page!",
     "closing_title": "GAMEPLAY.\nWORLDS.\nINTERESTING MACHINES.",
     "closing_text": "A collection of experiments, projects and things I've enjoyed making. Always learning, always building."
   },
@@ -22,8 +22,9 @@
       "Gameplay",
       "3D modelling",
       "Worldbuilding",
-      "Hard surface",
+      "Hard surface modelling",
       "Problem solving"
-    ]
+    ],
+    "portrait": "images/portrait.png"
   }
 }
