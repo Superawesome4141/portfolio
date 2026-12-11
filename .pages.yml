@@ -1,0 +1,126 @@
+# Pages CMS configuration - https://pagescms.org
+media:
+  input: images
+  output: images
+
+content:
+  - name: site
+    label: Page texts
+    type: file
+    path: content/site.json
+    fields:
+      - name: home
+        label: Home page
+        type: object
+        fields:
+          - { name: eyebrow, label: Small line above the headline, type: string }
+          - { name: line1, label: Headline line 1, type: string }
+          - { name: accent, label: Headline line 2 (coloured), type: string }
+          - { name: line3, label: Headline line 3, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - { name: closing_title, label: Closing title (one line per row), type: text }
+          - { name: closing_text, label: Closing text, type: text }
+      - name: pages
+        label: Page intro texts
+        type: object
+        fields:
+          - { name: jams_intro, label: Game Jams page, type: text }
+          - { name: artwork_intro, label: Artwork page, type: text }
+          - { name: projects_intro, label: Projects page, type: text }
+          - { name: contact_intro, label: Contact page, type: text }
+      - name: about
+        label: About page
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: text, label: Text (blank line = new paragraph), type: text }
+          - { name: tags, label: Areas of interest, type: string, list: true }
+          - { name: portrait, label: Portrait / workspace image, type: image }
+
+  - name: general
+    label: Email & social links
+    type: file
+    path: content/general.json
+    fields:
+      - { name: email, label: Email address, type: string }
+      - name: socials
+        label: Social links
+        type: object
+        fields:
+          - { name: linkedin, label: LinkedIn URL, type: string }
+          - { name: artstation, label: ArtStation URL, type: string }
+          - { name: github, label: GitHub URL, type: string }
+          - { name: sketchfab, label: Sketchfab URL, type: string }
+
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    fields:
+      - name: items
+        label: Projects (drag to reorder)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: subtitle, label: Short line under the title, type: string }
+          - name: category
+            label: Category (used for filter buttons)
+            type: select
+            options:
+              values: [Game, Prototype, Other]
+          - { name: featured, label: Show on the home page, type: boolean }
+          - { name: year, label: Year, type: string }
+          - { name: engine, label: Engine / tools, type: string }
+          - { name: role, label: Your role, type: string }
+          - { name: description, label: About this project, type: text }
+          - { name: process, label: Development process, type: text }
+          - { name: cover, label: Cover image, type: image }
+          - { name: gallery, label: Gallery images, type: image, list: true }
+
+  - name: artwork
+    label: Artwork
+    type: file
+    path: content/artwork.json
+    fields:
+      - name: items
+        label: Artwork (drag to reorder)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: subtitle, label: Short line under the title, type: string }
+          - name: category
+            label: Category (used for filter buttons)
+            type: select
+            options:
+              values: [3D, Concept, Other]
+          - { name: featured, label: Show on the home page, type: boolean }
+          - { name: year, label: Year, type: string }
+          - { name: engine, label: Engine / tools, type: string }
+          - { name: role, label: Your role, type: string }
+          - { name: description, label: About this project, type: text }
+          - { name: process, label: Development process, type: text }
+          - { name: cover, label: Cover image, type: image }
+          - { name: gallery, label: Gallery images, type: image, list: true }
+
+  - name: gamejams
+    label: Game Jams
+    type: file
+    path: content/gamejams.json
+    fields:
+      - name: items
+        label: Game Jams (drag to reorder)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: subtitle, label: Short line under the title, type: string }
+          - { name: featured, label: Show on the home page, type: boolean }
+          - { name: year, label: Year, type: string }
+          - { name: engine, label: Engine / tools, type: string }
+          - { name: role, label: Your role, type: string }
+          - { name: description, label: About this project, type: text }
+          - { name: process, label: Development process, type: text }
+          - { name: cover, label: Cover image, type: image }
+          - { name: gallery, label: Gallery images, type: image, list: true }
