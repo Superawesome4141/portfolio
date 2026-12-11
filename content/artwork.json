@@ -9,7 +9,10 @@
       "engine": "Blender, Substance Painter 3D, Unreal Engine 5",
       "description": "This is my rendition based on the concept art made by Carlos Arranz's \"Animal Characters\". This character was an absolute blast to make as it was one of the first times I've ever used sculpting. I've fully rigged this character and made several animations for it and exported these into Unreal engine. The whole process took me about 48 hours and the character was fully sculpted inside Blender with the textures being made inside Substance painter 3D.",
       "process": ".",
-      "cover": "/images/83bf055e-cba5-458e-87b1-7ee8c0c657d0_rw_1200.png"
+      "cover": "/images/83bf055e-cba5-458e-87b1-7ee8c0c657d0_rw_1200.png",
+      "gallery": [
+        "/images/83bf055e-cba5-458e-87b1-7ee8c0c657d0_rw_1200.png"
+      ]
     },
     {
       "title": "Tron Light cycle batons",
