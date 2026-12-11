@@ -3,7 +3,7 @@
     {
       "title": "Bad Habits",
       "subtitle": "Game jam / 2026",
-      "featured": false,
+      "featured": true,
       "year": "2026",
       "engine": "Unity",
       "description": "This game was made for the \"The game design\" internal game jam as part of my studies at Howest - Digital Arts and Entertainment as a second year student. Our task was to make a game within two days with the theme \"Old school\" as our starting point. And what is more old school than good old drinking and driving? Together with my two amazing teammates, we brainstormed over what our game should be about and what mechanics it should feature, spending the first hours of the jam making sure we had a solid idea and getting our mechanics in place. During this project I was mainly responsible for providing the visuals for the game, making all the meshes complete with their textures and some UI elements within our tight deadline.",
