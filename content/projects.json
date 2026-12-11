@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "title": "Dead Badge",
+      "category": "Game",
+      "subtitle": "First-person shooter · Unreal Engine 5",
+      "year": "202X",
+      "engine": "Unreal Engine 5",
+      "role": "Game design / Development",
+      "description": "An alternative-history crime thriller set in 1960s New York. Replace this with your own description.",
+      "process": "Describe your design decisions, development process, technical challenges and what you learned.",
+      "cover": "",
+      "gallery": [],
+      "featured": true
+    },
+    {
+      "title": "Project title two",
+      "category": "Prototype",
+      "subtitle": "Experimental mechanics",
+      "year": "202X",
+      "engine": "Unity",
+      "role": "Gameplay development",
+      "description": "Add a short introduction to this project.",
+      "process": "Describe your approach and contribution.",
+      "cover": "",
+      "gallery": [],
+      "featured": true
+    },
+    {
+      "title": "Project title three",
+      "category": "Game",
+      "subtitle": "Game development",
+      "year": "202X",
+      "engine": "",
+      "role": "",
+      "description": "Add a short introduction.",
+      "process": "Describe the development process.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    }
+  ]
+}

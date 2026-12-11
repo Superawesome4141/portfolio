@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "title": "Frog character",
+      "category": "3D",
+      "subtitle": "Character / 3D",
+      "year": "202X",
+      "description": "A character modelling project. Add your workflow, sculpting details and final renders.",
+      "process": "Describe your modelling and texturing process.",
+      "cover": "",
+      "gallery": [],
+      "featured": true
+    },
+    {
+      "title": "Light cycle batons",
+      "category": "3D",
+      "subtitle": "Prop / 3D",
+      "year": "202X",
+      "description": "A hard-surface prop project. Add modelling, materials and presentation details.",
+      "process": "Describe the workflow and tools used.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "Vehicle concepts",
+      "category": "Concept",
+      "subtitle": "Vehicle / Concept",
+      "year": "202X",
+      "description": "A collection of vehicle designs and hard-surface explorations.",
+      "process": "Describe your design process.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "Robot designs",
+      "category": "3D",
+      "subtitle": "Character / 3D",
+      "year": "202X",
+      "description": "Character and mechanical design experiments.",
+      "process": "Describe your workflow.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "Visual experiments",
+      "category": "Other",
+      "subtitle": "Experiments",
+      "year": "202X",
+      "description": "A collection of other visual explorations.",
+      "process": "Add relevant notes.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    }
+  ]
+}

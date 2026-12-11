@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "title": "Project title one",
+      "category": "Game Jam",
+      "subtitle": "Game jam / 2026",
+      "year": "2026",
+      "engine": "",
+      "role": "",
+      "description": "Describe the game jam, its theme, your role, your team and what you built.",
+      "process": "Describe your contribution and what you learned.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    },
+    {
+      "title": "Project title two",
+      "category": "Game Jam",
+      "subtitle": "Game jam / 2025",
+      "year": "2025",
+      "engine": "",
+      "role": "",
+      "description": "Describe the game jam, its theme, your role, your team and what you built.",
+      "process": "Describe your contribution and what you learned.",
+      "cover": "",
+      "gallery": [],
+      "featured": false
+    }
+  ]
+}

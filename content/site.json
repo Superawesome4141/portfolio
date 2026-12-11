@@ -1,0 +1,30 @@
+{
+  "home": {
+    "eyebrow": "Independent game developer / Belgium",
+    "line1": "MAKING",
+    "accent": "THINGS",
+    "line3": "THAT MOVE.",
+    "intro": "I'm a game developer with an interest in gameplay, worldbuilding, visual design and the little details that bring a world to life.",
+    "closing_title": "GAMEPLAY.\nWORLDS.\nINTERESTING MACHINES.",
+    "closing_text": "A collection of experiments, projects and things I've enjoyed making. Always learning, always building."
+  },
+  "pages": {
+    "jams_intro": "A collection of short development projects, collaborations and experiments.",
+    "artwork_intro": "A selection of 3D work, hard-surface experiments, character art and other creative explorations.",
+    "projects_intro": "A collection of games, prototypes and larger development projects. Explore the ideas, mechanics and work behind each one.",
+    "contact_intro": "Whether you want to discuss a project, collaborate or simply get in touch, I'd be happy to hear from you."
+  },
+  "about": {
+    "heading": "Hi, I'm Liam.",
+    "text": "I'm an aspiring independent game developer from Belgium. I enjoy working across different parts of game development, from designing mechanics and building worlds to creating 3D assets and solving technical problems.\n\nI'm always looking for new challenges, new things to learn and interesting projects to work on.",
+    "tags": [
+      "Game design",
+      "Gameplay",
+      "3D modelling",
+      "Worldbuilding",
+      "Hard surface",
+      "Problem solving"
+    ],
+    "portrait": ""
+  }
+}
