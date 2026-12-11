@@ -1,10 +1,10 @@
 {
   "home": {
     "eyebrow": "Independent game developer / Belgium",
-    "line1": "MAKINGTEST",
+    "line1": "MAKING",
     "accent": "THINGS",
-    "line3": "THAT MOVE. maybe",
-    "intro": "I'm an aspiring game developer from the little country of Belgium who cannot wait to start on the next project. Large or small, I'll do it all! Find out more about me in my \"About\" page!",
+    "line3": "THAT MOVE.",
+    "intro": "I'm a game developer with an interest in gameplay, worldbuilding, visual design and the little details that bring a world to life.",
     "closing_title": "GAMEPLAY.\nWORLDS.\nINTERESTING MACHINES.",
     "closing_text": "A collection of experiments, projects and things I've enjoyed making. Always learning, always building."
   },
@@ -15,16 +15,46 @@
     "contact_intro": "Whether you want to discuss a project, collaborate or simply get in touch, I'd be happy to hear from you."
   },
   "about": {
-    "heading": "Well hello there!",
-    "text": "My name is Liam Verstraeten and I've been inspired by games for well over a decade now, always amazed at how someone somewhere could come up with all of these amazing ideas and make a truly engaging experience for all to enjoy. And now after years of study and practice I too have the chance to throw my own hat into this ring filled with talent and passion and cannot wait to do so! But before I do all that let me introduce myself a little bit more.\n\nI'm an aspiring game designer/3D generalist interested in basically everything connected to creating wonderfull experiences for an audience to enjoy.\nI've spend the last few years learning about this industry and so far it hasn't scared me off!\n\nFrom a young age on I was already obsessed with machinery, vehicles and processes. I still have giant A3 canvases lying around my attic with split up drawings from factories assembling all sorts of items that I drew when I was 6 years old. It was no wonder then that I went on to graduate with a graduate degree in electromechanics later in life.\nWith my background in electromechanics I've come to really enjoy problem solving, it feels like a puzzle to me, things that could be optimized, processes streamlined. It's only natural then that I've accumulated thousands of hours in sandbox titles like \"Space Engineers\", \"Scrap Mechanic\", \"Factorio\" and so on, those type of games really get my gears turning!\n\nMy obsession with mechanical items hasn't left me either, I plan to deeply invest in these types of projects throughout my career.",
+    "heading": "Hi, I'm Liam.",
+    "text": "I'm an aspiring independent game developer from Belgium. I enjoy working across different parts of game development, from designing mechanics and building worlds to creating 3D assets and solving technical problems.\n\nI'm always looking for new challenges, new things to learn and interesting projects to work on.",
     "tags": [
       "Game design",
       "Gameplay",
       "3D modelling",
       "Worldbuilding",
-      "Hard surface modelling",
+      "Hard surface",
       "Problem solving"
     ],
-    "portrait": "images/portrait.png"
+    "portrait": "",
+    "eyebrow": "A little about me",
+    "title": "THE PERSON",
+    "accent": "BEHIND IT."
+  },
+  "jams": {
+    "eyebrow": "Small games / Experiments",
+    "title": "GAME",
+    "accent": "JAMS."
+  },
+  "artwork": {
+    "eyebrow": "Models / Renders / Concepts",
+    "title": "THE",
+    "accent": "ARTWORK."
+  },
+  "projects": {
+    "eyebrow": "Games / Prototypes / Development",
+    "title": "THE",
+    "accent": "PROJECTS."
+  },
+  "contact": {
+    "eyebrow": "Have a project in mind?",
+    "title": "LET'S",
+    "accent": "TALK."
+  },
+  "site": {
+    "name": "LIAM VERSTRAETEN",
+    "footer": "LIAM VERSTRAETEN — PORTFOLIO",
+    "featured_eyebrow": "Selected work / 01—03",
+    "featured_title": "FEATURED WORK",
+    "featured_hint": "CLICK TO EXPLORE ↗"
   }
 }
