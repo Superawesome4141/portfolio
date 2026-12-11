@@ -1,7 +1,7 @@
 {
   "home": {
     "eyebrow": "Independent game developer / Belgium",
-    "line1": "MAKING",
+    "line1": "MAKINGTEST",
     "accent": "THINGS",
     "line3": "THAT MOVE.",
     "intro": "I'm a game developer with an interest in gameplay, worldbuilding, visual design and the little details that bring a world to life.",
@@ -24,7 +24,6 @@
       "Worldbuilding",
       "Hard surface",
       "Problem solving"
-    ],
-    "portrait": ""
+    ]
   }
 }
