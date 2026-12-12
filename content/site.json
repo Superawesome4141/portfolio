@@ -38,7 +38,9 @@
     "footer": "LIAM VERSTRAETEN — PORTFOLIO",
     "featured_eyebrow": "Selected work / 01—03",
     "featured_title": "FEATURED WORK",
-    "featured_hint": "CLICK TO EXPLORE ↗"
+    "featured_hint": "CLICK TO EXPLORE ↗",
+    "gallery_title": "Project gallery",
+    "info_title": "PROJECT INFORMATION"
   },
   "about": {
     "eyebrow": "A little about me",
@@ -54,5 +56,14 @@
       "Problem solving"
     ],
     "portrait": "/images/portrait.png"
+  },
+  "text_sizes": {
+    "body": 16,
+    "small": 12,
+    "nav": 12,
+    "card_title": 18,
+    "subheading": 26,
+    "section_title": 40,
+    "title_scale": 100
   }
 }
