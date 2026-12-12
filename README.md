@@ -68,3 +68,13 @@ git push -u origin main
 - **Images don't show:** file names are case-sensitive on GitHub (`Cover.JPG` ≠ `cover.jpg`), and the path in the CMS must match the file in `images/`.
 - **Changes not visible:** wait a minute, then hard refresh (Ctrl/Cmd + Shift + R). Check the **Actions** tab for a failed deployment.
 - **No forms in Pages CMS:** `.pages.yml` is missing from the repo's top level.
+
+
+---
+# Project pages (Projects / Artwork / Game Jams) — how the content works
+- **Cover**: thumbnail on the gallery card (image, gif or video; cropped to fit the card on purpose).
+- **Header slideshow** (optional): the media at the top of the project page. Add several images/gifs/videos to get arrows + dots. Leave it empty to show the cover. Never cropped.
+- **Text sections**: each has an optional title, optional text and optional media shown under the text. Leave the title empty for no title; add a media-only section to put media between two texts. Drag sections to reorder.
+- **Gallery**: images, gifs and videos at the bottom (never cropped; images open large when clicked).
+- **Videos** must be `.mp4` (H.264) or `.webm`. `.mkv` does not play in browsers: convert it first (e.g. with HandBrake). Keep videos small (a few MB) so the site stays fast.
+- **Text sizes**: Page texts > Text sizes (pixels; "Giant titles" is a percentage).
