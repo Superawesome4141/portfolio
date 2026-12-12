@@ -43,13 +43,13 @@
     "info_title": "PROJECT INFORMATION"
   },
   "text_sizes": {
-    "body": 16,
-    "small": 12,
-    "nav": 12,
-    "card_title": 18,
-    "subheading": 26,
-    "section_title": 40,
-    "title_scale": 100
+    "body": 20,
+    "small": 16,
+    "nav": 14,
+    "card_title": 20,
+    "subheading": 28,
+    "section_title": 42,
+    "title_scale": 108
   },
   "about": {
     "eyebrow": "A little about me",
