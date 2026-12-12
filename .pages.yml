@@ -63,6 +63,19 @@ content:
           - { name: featured_eyebrow, label: Home "featured" small line, type: string }
           - { name: featured_title, label: Home "featured" heading, type: string }
           - { name: featured_hint, label: Home "featured" hint (top right), type: string }
+          - { name: gallery_title, label: Small title above the project gallery, type: string }
+          - { name: info_title, label: Small title above the project information, type: string }
+      - name: text_sizes
+        label: Text sizes (in pixels - bigger number = bigger text)
+        type: object
+        fields:
+          - { name: body, label: Normal text (paragraphs), type: number, description: "Default 16" }
+          - { name: small, label: Small text (small lines above titles, tags, info panel, filters), type: number, description: "Default 12" }
+          - { name: nav, label: Menu at the top, type: number, description: "Default 12" }
+          - { name: card_title, label: Titles on the gallery cards, type: number, description: "Default 18" }
+          - { name: subheading, label: Section titles on project pages (About this project ...), type: number, description: "Default 26" }
+          - { name: section_title, label: Big section titles (Featured work, Well hello there!), type: number, description: "Default 40" }
+          - { name: title_scale, label: Giant page titles (100 = default, 120 = 20% bigger), type: number, description: "Percent. Default 100" }
       - name: about
         label: About page
         type: object
@@ -111,10 +124,36 @@ content:
           - { name: year, label: Year, type: string }
           - { name: engine, label: Engine / tools, type: string }
           - { name: role, label: Your role, type: string }
-          - { name: description, label: About this project, type: text }
-          - { name: process, label: Development process, type: text }
-          - { name: cover, label: Cover image, type: image }
-          - { name: gallery, label: Gallery images, type: image, list: true }
+          - name: cover
+            label: Cover (thumbnail on the gallery card - image, gif or video)
+            type: file
+            options:
+              categories: [image, video]
+          - name: header_media
+            label: Header slideshow (optional - the media at the top of the page. Leave empty to use the cover)
+            type: file
+            list: true
+            options:
+              categories: [image, video]
+          - name: sections
+            label: Text sections (drag to reorder - add media between texts)
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Section title (leave empty for no title), type: string }
+              - { name: text, label: Text (leave empty for media only), type: text }
+              - name: media
+                label: Media shown under this text (images, gifs, videos)
+                type: file
+                list: true
+                options:
+                  categories: [image, video]
+          - name: gallery
+            label: Gallery (images, gifs, videos shown at the bottom)
+            type: file
+            list: true
+            options:
+              categories: [image, video]
 
   - name: artwork
     label: Artwork
@@ -137,10 +176,36 @@ content:
           - { name: year, label: Year, type: string }
           - { name: engine, label: Engine / tools, type: string }
           - { name: role, label: Your role, type: string }
-          - { name: description, label: About this project, type: text }
-          - { name: process, label: Development process, type: text }
-          - { name: cover, label: Cover image, type: image }
-          - { name: gallery, label: Gallery images, type: image, list: true }
+          - name: cover
+            label: Cover (thumbnail on the gallery card - image, gif or video)
+            type: file
+            options:
+              categories: [image, video]
+          - name: header_media
+            label: Header slideshow (optional - the media at the top of the page. Leave empty to use the cover)
+            type: file
+            list: true
+            options:
+              categories: [image, video]
+          - name: sections
+            label: Text sections (drag to reorder - add media between texts)
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Section title (leave empty for no title), type: string }
+              - { name: text, label: Text (leave empty for media only), type: text }
+              - name: media
+                label: Media shown under this text (images, gifs, videos)
+                type: file
+                list: true
+                options:
+                  categories: [image, video]
+          - name: gallery
+            label: Gallery (images, gifs, videos shown at the bottom)
+            type: file
+            list: true
+            options:
+              categories: [image, video]
 
   - name: gamejams
     label: Game Jams
@@ -158,7 +223,33 @@ content:
           - { name: year, label: Year, type: string }
           - { name: engine, label: Engine / tools, type: string }
           - { name: role, label: Your role, type: string }
-          - { name: description, label: About this project, type: text }
-          - { name: process, label: Development process, type: text }
-          - { name: cover, label: Cover image, type: image }
-          - { name: gallery, label: Gallery images, type: image, list: true }
+          - name: cover
+            label: Cover (thumbnail on the gallery card - image, gif or video)
+            type: file
+            options:
+              categories: [image, video]
+          - name: header_media
+            label: Header slideshow (optional - the media at the top of the page. Leave empty to use the cover)
+            type: file
+            list: true
+            options:
+              categories: [image, video]
+          - name: sections
+            label: Text sections (drag to reorder - add media between texts)
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Section title (leave empty for no title), type: string }
+              - { name: text, label: Text (leave empty for media only), type: text }
+              - name: media
+                label: Media shown under this text (images, gifs, videos)
+                type: file
+                list: true
+                options:
+                  categories: [image, video]
+          - name: gallery
+            label: Gallery (images, gifs, videos shown at the bottom)
+            type: file
+            list: true
+            options:
+              categories: [image, video]
