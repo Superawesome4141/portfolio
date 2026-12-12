@@ -5,11 +5,12 @@
     "accent": "GAMES",
     "line3": "EXIST",
     "intro": "I'm an aspiring game developer from the little country of Belgium who cannot wait to start on the next project. Large or small, I'll do it all! Find out more about me in my \"About\" page!",
-    "closing_title": "ENYONE\nCAN\nCREATE"
+    "closing_title": "ENYONE\nCAN\nCREATE",
+    "closing_text": "."
   },
   "pages": {
-    "jams_intro": "A collection of short development projects, collaborations and experiments.",
-    "artwork_intro": "A selection of 3D work, hard-surface experiments, character art and other creative explorations.",
+    "jams_intro": "A collection of game jam projects.",
+    "artwork_intro": "A selection of creative works.",
     "projects_intro": "A collection of games, prototypes and larger development projects.",
     "contact_intro": "Whether you want to discuss a project, collaborate or simply get in touch, I'd be happy to hear from you."
   },
